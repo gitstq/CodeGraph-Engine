@@ -1,0 +1,2 @@
+# CodeGraph-Lite 零外部依赖
+# 所有功能使用Python标准库实现

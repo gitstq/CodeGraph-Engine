@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CodeGraph-Lite 输出
+.codegraph/
+codegraph.json
+codegraph.md
+codegraph.dot
+
+# 测试
+.pytest_cache/
+.coverage
+htmlcov/

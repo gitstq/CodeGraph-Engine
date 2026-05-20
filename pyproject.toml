@@ -1,0 +1,18 @@
+# CodeGraph-Lite 项目配置文件
+# 零外部依赖，纯Python 3.8+实现
+
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "codegraph-lite"
+version = "1.0.0"
+description = "轻量级本地代码语义图谱构建与AI上下文优化引擎"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+keywords = ["code-graph", "ast", "semantic", "llm", "context-compression"]
+
+[project.scripts]
+codegraph = "codegraph_lite.cli:main"
